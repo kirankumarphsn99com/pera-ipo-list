@@ -1,5 +1,5 @@
 {
- "at": 1798420081562,
+ "at": 1798427819039,
  "list": [
   {
    "id": "oswal-cables",
@@ -178,6 +178,190 @@
     ]
    ],
    "use": "Plant and machinery, repayment of secured loans and general corporate needs."
+  },
+  {
+   "id": "anjali-labtech",
+   "nm": "Anjali LabTech",
+   "seg": "NSE, BSE",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "list": "2026-12-28",
+   "lo": 512,
+   "hi": 539,
+   "size": "₹1,100 Cr"
+  },
+  {
+   "id": "apar-advertisers",
+   "nm": "Apar Advertisers",
+   "seg": "BSE SME",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "list": "2026-12-28",
+   "lo": 71,
+   "hi": 75,
+   "size": "About ₹19 Cr"
+  },
+  {
+   "id": "neptune-holidays",
+   "nm": "Neptune Holidays",
+   "seg": "BSE SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "list": "2026-12-29",
+   "lo": 68,
+   "hi": 72,
+   "size": "₹33.18 Cr"
+  },
+  {
+   "id": "eco-fuel-systems-india",
+   "nm": "Eco Fuel Systems (India)",
+   "seg": "NSE SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "list": "2026-12-29",
+   "lo": 102,
+   "hi": 108,
+   "size": "₹64.83 Cr"
+  },
+  {
+   "id": "appl-containers",
+   "nm": "APPL Containers",
+   "seg": "NSE, BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "list": "2026-12-24",
+   "lo": 774,
+   "hi": 819
+  },
+  {
+   "id": "hotel-polo-towers",
+   "nm": "Hotel Polo Towers",
+   "seg": "NSE, BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "list": "2026-12-24",
+   "lo": 255,
+   "hi": 268
+  },
+  {
+   "id": "ujin-pharma",
+   "nm": "Ujin Pharma",
+   "seg": "NSE, BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "list": "2026-12-24",
+   "lo": 145,
+   "hi": 153
+  },
+  {
+   "id": "carlsberg-india",
+   "nm": "Carlsberg India",
+   "seg": "NSE, BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "list": "2026-12-24",
+   "lo": 404,
+   "hi": 425
+  },
+  {
+   "id": "harit-industries",
+   "nm": "Harit Industries",
+   "seg": "SME",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "list": "2026-12-24",
+   "lo": 114,
+   "hi": 120
+  },
+  {
+   "id": "sillverton-industries",
+   "nm": "Sillverton Industries",
+   "seg": "NSE, BSE",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "list": "2026-12-23",
+   "lo": 68,
+   "hi": 72
+  },
+  {
+   "id": "svatantra-microfin",
+   "nm": "Svatantra Microfin",
+   "seg": "NSE, BSE",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "list": "2026-12-23",
+   "lo": 104,
+   "hi": 110
+  },
+  {
+   "id": "dasra-healthcare",
+   "nm": "Dasra Healthcare",
+   "seg": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "list": "2026-12-22",
+   "lo": 184,
+   "hi": 194
+  },
+  {
+   "id": "meta-tech-ventures",
+   "nm": "Meta Tech Ventures",
+   "seg": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "list": "2026-12-22",
+   "lo": 77,
+   "hi": 77
+  },
+  {
+   "id": "paptech-corp",
+   "nm": "Paptech Corp",
+   "seg": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "list": "2026-12-22",
+   "lo": 95,
+   "hi": 100
+  },
+  {
+   "id": "alps-digital-devices",
+   "nm": "Alps Digital Devices",
+   "seg": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "list": "2026-12-22",
+   "lo": 112,
+   "hi": 118
+  },
+  {
+   "id": "oyo",
+   "nm": "OYO",
+   "seg": "NSE, BSE",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "list": "2026-12-18",
+   "lo": 12,
+   "hi": 13
+  },
+  {
+   "id": "atomberg-technologies",
+   "nm": "Atomberg Technologies",
+   "seg": "NSE, BSE",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "list": "2026-12-18",
+   "lo": 120,
+   "hi": 127
+  },
+  {
+   "id": "govindah-nutrition",
+   "nm": "Govindah Nutrition",
+   "seg": "SME",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "list": "2026-12-18",
+   "lo": 169,
+   "hi": 178
   }
  ]
 }
