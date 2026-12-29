@@ -1,5 +1,5 @@
 {
- "at": 1798427819039,
+ "at": 1798514181020,
  "list": [
   {
    "id": "oswal-cables",
@@ -102,6 +102,30 @@
     ]
    ],
    "use": "Working capital, loan repayment and general corporate needs."
+  },
+  {
+   "id": "utazzo-services",
+   "nm": "Utazzo Services",
+   "seg": "BSE SME",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "list": "2027-01-04",
+   "lo": 63,
+   "hi": 63,
+   "lot": 2000,
+   "min": 4000,
+   "size": "₹17.49 Cr",
+   "fresh": "₹17.49 Cr",
+   "ofs": "Nil",
+   "about": "Travel company offering holiday packages, group and corporate trips, bookings and visa help.",
+   "fin": [
+    [
+     "FY26",
+     "22.07",
+     "4.22"
+    ]
+   ],
+   "use": "Working capital, its technology platform and general company needs."
   },
   {
    "id": "sagar-defence-engineering",
@@ -332,36 +356,6 @@
    "list": "2026-12-22",
    "lo": 112,
    "hi": 118
-  },
-  {
-   "id": "oyo",
-   "nm": "OYO",
-   "seg": "NSE, BSE",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "list": "2026-12-18",
-   "lo": 12,
-   "hi": 13
-  },
-  {
-   "id": "atomberg-technologies",
-   "nm": "Atomberg Technologies",
-   "seg": "NSE, BSE",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "list": "2026-12-18",
-   "lo": 120,
-   "hi": 127
-  },
-  {
-   "id": "govindah-nutrition",
-   "nm": "Govindah Nutrition",
-   "seg": "SME",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "list": "2026-12-18",
-   "lo": 169,
-   "hi": 178
   }
  ]
 }
