@@ -1,6 +1,24 @@
 {
- "at": 1798686996513,
+ "at": 1798773379479,
  "list": [
+  {
+   "id": "nexa-defence",
+   "nm": "Nexa Defence (I)",
+   "seg": "NSE SME",
+   "open": "2027-01-07",
+   "close": "2027-01-11",
+   "allot": "2027-01-12",
+   "list": "2027-01-14",
+   "lo": 119,
+   "hi": 125,
+   "lot": 1000,
+   "min": 2000,
+   "size": "₹42.05 Cr",
+   "fresh": "₹42.05 Cr",
+   "ofs": "Nil",
+   "about": "Makes and services ground support equipment, test rigs and test benches for defence and aerospace customers.",
+   "use": "Working capital, new machinery and general company needs."
+  },
   {
    "id": "oswal-cables",
    "nm": "Oswal Cables",
